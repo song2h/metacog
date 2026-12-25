@@ -1,5 +1,7 @@
 # metacog
 
+**[Español](README.es.md)**
+
 **Check what your coding agent says against what it actually did.**
 
 Coding agents (Claude Code, Muse Code, Codex) run commands, edit code and touch infrastructure, and then *tell* you what happened. The failures that hurt are not crashes. They are confident reports that are not true: "all tests pass" after a test was skipped, "deployed" when the pod crashes a minute later, a dependency whose name the model made up.
